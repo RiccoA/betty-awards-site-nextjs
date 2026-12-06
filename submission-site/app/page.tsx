@@ -56,10 +56,16 @@ export default function HomePage() {
             <div className="p-8 bg-blue-600">
                 <h2 className="mb-1 text-xl font-bold text-white uppercase">The upcoming deadlines are as follows:</h2>
                 <p className="text-white text-sm mb-2">
-                    Summer 2026 Contest deadline is June 1, 2026. Winners will be announced on July 31, 2026.
+                  Winter 2027 Contest deadline is January 2, 2027. Winners will be announced on March 1, 2027.
+                  </p>
+                  <p className="text-white text-sm mb-2">
+                  Spring 2027 Contest deadline is April 1, 2027. Winners will be announced on July 1, 2027.
                 </p>
                 <p className="text-white text-sm mb-2">
-                    Fall 2026 Contest deadline is October 1, 2026. Winners will be announced on November 1, 2026.
+                  Summer 2027 Contest deadline is August 1, 2027. Winners will be announced September 1, 2027. 
+                </p>
+                <p className="text-white text-sm mb-2">
+                  Fall 2027 Contest deadline is October 1, 2027. Winners will be announced on December 1, 2027.
                 </p>
                 {/* <p className="text-white text-sm mb-2">
                     Winter 2027 Contest deadline is January 9, 2027. Winners will be announced on March 1, 2027.
@@ -90,27 +96,27 @@ export default function HomePage() {
           <div className="px-4 py-8 md:px-8">
               <h1 className="mb-2 text-3xl font-extrabold uppercase text-pink-600">
                   <i aria-hidden="true" className="fas fa-medal"></i>
-                  The Summer 2026 Winners Are
+                  The Fall 2026 Winners Are
                   <i aria-hidden="true" className="fas fa-medal"></i>
               </h1>
 
               <div className="py-3">
-                    <div className="font-bold">1st Place:  Sahithya, age 12</div>
+                    <div className="font-bold">1st Place:  Audrea, age 11</div>
                           <div className="underline text-blue-601 hover:text-blue-400 story">
-                            A Relic Cradle
+                            The Do-Over
                           </div>
                       </div>
               <div className="py-3 ">
-                    <div className="font-bold">2nd Place: Chole, age 10</div>
+                    <div className="font-bold">2nd Place: Zelda, age 12</div>
                           <div className="underline text-blue-601 hover:text-blue-400">
-                            The Forest's Deforestation
+                            Through the Years
                           </div>
                       </div>
 
               <div className="py-3">
-                    <div className="font-bold">3rd Place:  Kabir, age 12</div>
+                    <div className="font-bold">3rd Place:  Joanne, age 9</div>
                           <div className="underline text-blue-601 hover:text-blue-400">
-                            Vengeance of the Cacti
+                            Rotting-Bread
                           </div>
                     </div>
             

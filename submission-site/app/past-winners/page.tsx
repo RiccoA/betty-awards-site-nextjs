@@ -7,6 +7,12 @@ export default function PastWinnersPage() {
         <i aria-hidden="true" className="fas fa-medal text-pink-600"></i>
     </h1>
     <p className="mb-4">
+      <strong>Summer 2026</strong>
+        1st Place &ndash; Sahithya<br />
+        2nd Place &ndash; Chloe<br />
+        3rd Place &ndash; Kabir<br />
+    </p>
+    <p className="mb-4">
       <strong>Spring 2026</strong>
         1st Place &ndash; Averie T<br />
         2nd Place &ndash; Kunxi H.<br />
